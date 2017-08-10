@@ -24,7 +24,9 @@ To use the tutorials you will need to install the versions of Matlab and the Xil
 ### Modifications to be run after installs ###
 
 #### ROACH1/2 ####
-Xilinx removed support for several hardware pcores we use for ROACH1/2 from ISE 14. So the current solution is to add the following pcores from the Xilinx 11 install to your XPS_ROACH_BASE/pcores folder or to your 14 install directory at Xilinx/14.7/ISE_DS/EDK/hw/XilinxProcessorIPLib/pcore. [https://www.dropbox.com/s/eq57n5td37yrwma/pcores_for_ise13.zip?dl=1 Link to the 11 opb pcores]
+Xilinx removed support for several hardware pcores we use for ROACH1/2 from ISE 14. So the current solution is to add the following pcores from the Xilinx 11 install to your XPS_ROACH_BASE/pcores folder or to your 14 install directory at Xilinx/14.7/ISE_DS/EDK/hw/XilinxProcessorIPLib/pcore.
+
+[OPB pcores](https://www.dropbox.com/s/eq57n5td37yrwma/pcores_for_ise13.zip?dl=1 "OPB Pcores")
 
 * bram_if_cntlr_v1_00_a
 * bram_if_cntlr_v1_00_b
