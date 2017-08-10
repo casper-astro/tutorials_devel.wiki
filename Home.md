@@ -24,7 +24,7 @@ To use the tutorials you will need to install the versions of Matlab and the Xil
 ### Modifications to be run after installs ###
 
 #### ROACH1/2 ####
-Xilinx removed support for several hardware pcores we use for ROACH1/2 from ISE 14. So the current solution is to add the following pcores from the Xilinx 11 install to your XPS_ROACH_BASE/pcores folder or to your 14 install directory at Xilinx/14.7/ISE_DS/EDK/hw/XilinxProcessorIPLib/pcore.
+Xilinx removed support for several hardware pcores we use for ROACH1/2 from ISE 14. So the current solution is to add the following pcores from the Xilinx 11 install to your `XPS_ROACH_BASE/pcores` folder or to your 14 install directory at `Xilinx/14.7/ISE_DS/EDK/hw/XilinxProcessorIPLib/pcore`.
 
 [OPB pcores](https://www.dropbox.com/s/eq57n5td37yrwma/pcores_for_ise13.zip?dl=1 "OPB Pcores")
 
@@ -42,14 +42,20 @@ Xilinx removed support for several hardware pcores we use for ROACH1/2 from ISE 
 
 The syntax in the Xilinx Perl scripts is not supported under the Ubuntu default shell Dash.
 Change the symbolic link sh -> dash to sh -> bash:
-*cd /bin/
-*sudo rm sh
-*sudo ln -s bash sh
+```shell
+cd /bin/
+sudo rm sh
+sudo ln -s bash sh
+```
 
 Point gmake to make by creating the symbolic link gmake -> make:
-*cd /usr/bin/
-*sudo ln -s make gmake
+```shell
+cd /usr/bin/
+sudo ln -s make gmake
+```
 
 If you are not getting any blocks in Simulink (Only seen in CentOS)
 change the permissions on /tmp/LibraryBrowser to a+rwx:
-*chmod a+rwx /tmp/LibraryBrowser
+```shell
+chmod a+rwx /tmp/LibraryBrowser
+```
