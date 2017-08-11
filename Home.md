@@ -5,8 +5,17 @@ Welcome to the CASPER tutorials wiki page. Here you will find all the current tu
 
 It is recommended to start with the introduction tutorial for the platform of your liking, then do that platform's GBE tutorial and finally move onto the spectrometer or correlator tutorial.
 
+Currently there are four hardware platforms supported through the CASPER Community:
+1. ROACH
+2. ROACH2
+3. SKARAB
+4. SNAP
+
+It is worth noting that even though SNAP (and SKARAB) require their firmwares to be developed using Xilinx's Vivado (as opposed to ISE), the **SNAP** tutorials are **very** similar to the ROACH/2 tutorials. In fact, the only real difference is the choice of hardware platform that is made in Simulink. This is done by selecting the **SNAP** Yellow Block in the Simulink library under *CASPER XPS Blockset -> Hardware Platforms*
+
 ## Tutorial Instructions ##
 ### Vivado ###
+
 #### SNAP ####
 1. [Introduction Tut](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SNAP "SNAP Introduction Tut")
 2. [10GbE Tut](https://casper.berkeley.edu/wiki/Tutorial_10GBE_SNAP "SNAP 40GbE Tut")
