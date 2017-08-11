@@ -5,6 +5,22 @@ Welcome to the CASPER tutorials wiki page. Here you will find all the current tu
 
 It is recommended to start with the introduction tutorial for the platform of your liking, then do that platform's GBE tutorial and finally move onto the spectrometer or correlator tutorial.
 
+## Tutorial Instructions ##
+### Vivado ###
+#### SNAP ####
+* [Introduction Tut](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SNAP "SNAP Introduction Tut")
+* [10GbE Tut](https://casper.berkeley.edu/wiki/Tutorial_10GBE_SNAP "SNAP 40GbE Tut")
+#### SKARAB ####
+* [Introduction Tut](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SKARAB "SKARAB Introduction Tut")
+* [40GbE Tut](https://casper.berkeley.edu/wiki/Tutorial_40GBE_SKARAB "SKARAB 40GbE Tut")
+* [HMC Tut](https://casper.berkeley.edu/wiki/Tutorial_HMC "SKARAB HMC Tut")
+### ISE ###
+#### ROACH1/2 ####
+* [Introduction Tut](https://github.com/casper-astro/tutorials_devel/tree/workshop2017/ise/roach/tut_intro "ROACH Introduction Tut")
+* [10GbE Tut](https://github.com/casper-astro/tutorials_devel/tree/workshop2017/ise/roach/tut_40gbe "ROACH 10GbE Tut")
+* [Spectrometer Tut](https://github.com/casper-astro/tutorials_devel/tree/workshop2017/ise/roach/tut_hmc "ROACH HMC Tut")
+* [Correlator Tut](https://github.com/casper-astro/tutorials_devel/tree/workshop2017/ise/roach/tut_hmc "ROACH HMC Tut")
+
 ## Environment setup ##
 
 ### OS ###
