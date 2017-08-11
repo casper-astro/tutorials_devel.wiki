@@ -8,18 +8,18 @@ It is recommended to start with the introduction tutorial for the platform of yo
 ## Tutorial Instructions ##
 ### Vivado ###
 #### SNAP ####
-* [Introduction Tut](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SNAP "SNAP Introduction Tut")
-* [10GbE Tut](https://casper.berkeley.edu/wiki/Tutorial_10GBE_SNAP "SNAP 40GbE Tut")
+1. [Introduction Tut](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SNAP "SNAP Introduction Tut")
+2. [10GbE Tut](https://casper.berkeley.edu/wiki/Tutorial_10GBE_SNAP "SNAP 40GbE Tut")
 #### SKARAB ####
-* [Introduction Tut](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SKARAB "SKARAB Introduction Tut")
-* [40GbE Tut](https://casper.berkeley.edu/wiki/Tutorial_40GBE_SKARAB "SKARAB 40GbE Tut")
-* [HMC Tut](https://casper.berkeley.edu/wiki/Tutorial_HMC "SKARAB HMC Tut")
+1. [Introduction Tut](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SKARAB "SKARAB Introduction Tut")
+2. [40GbE Tut](https://casper.berkeley.edu/wiki/Tutorial_40GBE_SKARAB "SKARAB 40GbE Tut")
+3. [HMC Tut](https://casper.berkeley.edu/wiki/Tutorial_HMC "SKARAB HMC Tut")
 ### ISE ###
 #### ROACH1/2 ####
-* [Introduction Tut](https://github.com/casper-astro/tutorials_devel/tree/workshop2017/ise/roach/tut_intro "ROACH Introduction Tut")
-* [10GbE Tut](https://github.com/casper-astro/tutorials_devel/tree/workshop2017/ise/roach/tut_40gbe "ROACH 10GbE Tut")
-* [Spectrometer Tut](https://github.com/casper-astro/tutorials_devel/tree/workshop2017/ise/roach/tut_hmc "ROACH HMC Tut")
-* [Correlator Tut](https://github.com/casper-astro/tutorials_devel/tree/workshop2017/ise/roach/tut_hmc "ROACH HMC Tut")
+1. [Introduction Tut](https://casper.berkeley.edu/wiki/Tutorials#Introduction_to_Simulink_.28ROACH.29)
+2. [10GbE Tut](https://casper.berkeley.edu/wiki/Tutorials#10GbE_Interface)
+3. [Spectrometer Tut](https://casper.berkeley.edu/wiki/Tutorials#Wideband_Spectrometer)
+4. [Correlator Tut](https://casper.berkeley.edu/wiki/Tutorials#Wideband_Pocket_Correlator)
 
 ## Environment setup ##
 
