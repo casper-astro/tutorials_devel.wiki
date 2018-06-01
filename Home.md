@@ -14,15 +14,20 @@ Currently there are four hardware platforms supported through the CASPER Communi
 It is worth noting that even though SNAP (and SKARAB) require their firmwares to be developed using Xilinx's Vivado (as opposed to ISE), the **SNAP** tutorials are **very** similar to the ROACH/2 tutorials. In fact, the only real difference is the choice of hardware platform that is made in Simulink. This is done by selecting the **SNAP** Yellow Block in the Simulink library under *CASPER XPS Blockset -> Hardware Platforms*
 
 ## Tutorial Instructions ##
+
+If you are new to astronomy signal processing, here is [Tutorial 0: some basic introduction into astronomy signal processing](https://github.com/SparkePei/tut0) If you already have a lot of experience on it, you can go directly to the introduction tutorials below for CASPER FPGA design and implementation.
+
 ### Vivado ###
 
 #### SNAP ####
-1. [Introduction Tut](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SNAP "SNAP Introduction Tut")
-2. [10GbE Tut](https://casper.berkeley.edu/wiki/Tutorial_10GBE_SNAP "SNAP 40GbE Tut")
+1. Introduction Tutorial: [Step-by-Step](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_ROACH2) or [Completed](https://github.com/casper-astro/tutorials_devel/tree/master/vivado/snap/tut_intro)
+2. 10GbE Tutorial: [Step-by-Step](https://casper.berkeley.edu/wiki/Tutorial_10GbE_ROACH2) or [Completed](https://github.com/casper-astro/tutorials_devel/tree/master/vivado/snap/tut_tge)
+3. Spectrometer Tutorial [Step-by-Step](https://casper.berkeley.edu/wiki/Wideband_Spectrometer) or  [Completed](https://github.com/casper-astro/tutorials_devel/tree/master/vivado/snap/tut_spec)
+4. Correlator Tutorial [Step-by-Step](https://casper.berkeley.edu/wiki/Tutorial_Wideband_Pocket_Correlator) or [Completed](https://github.com/casper-astro/tutorials_devel/tree/master/vivado/snap/tut_corr)
 #### SKARAB ####
-1. [Introduction Tut](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SKARAB "SKARAB Introduction Tut")
-2. [40GbE Tut](https://casper.berkeley.edu/wiki/Tutorial_40GBE_SKARAB "SKARAB 40GbE Tut")
-3. [HMC Tut](https://casper.berkeley.edu/wiki/Tutorial_HMC "SKARAB HMC Tut")
+1. Introduction Tutorial [Step-by-Step](https://casper.berkeley.edu/wiki/Introduction_to_Simulink_SKARAB) or [Completed](https://github.com/casper-astro/tutorials_devel/tree/master/vivado/skarab/tut_intro)
+2. 40GbE Tutorial [Step-by-Step](https://casper.berkeley.edu/wiki/Tutorial_40GBE_SKARAB) or [Completed](https://github.com/casper-astro/tutorials_devel/tree/master/vivado/skarab/tut_40gbe)
+3. HMC Tutorial [Step-by-Step](https://casper.berkeley.edu/wiki/Tutorial_HMC) or [Completed](https://github.com/casper-astro/tutorials_devel/tree/master/vivado/skarab/tut_hmc)
 ### ISE ###
 #### ROACH1/2 ####
 1. [Introduction Tut](https://casper.berkeley.edu/wiki/Tutorials#Introduction_to_Simulink_.28ROACH.29)
