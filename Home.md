@@ -15,7 +15,9 @@ It is worth noting that even though SNAP (and SKARAB) require their firmwares to
 
 ## Tutorial Instructions ##
 
-If you are new to astronomy signal processing, here is [Tutorial 0: some basic introduction into astronomy signal processing](https://github.com/SparkePei/tut0) If you already have a lot of experience on it, you can go directly to the introduction tutorials below for CASPER FPGA design and implementation.
+If you are new to astronomy signal processing, here is [Tutorial 0: some basic introduction into astronomy signal processing.](https://github.com/SparkePei/tut0) If you already have a lot of experience on it, you can go directly to the introduction tutorials below for CASPER FPGA design and implementation.
+
+If you are a beginner, we recommend the Step-by-Step tutorials, however if you should get stuck, prefer a less tedious method of learning, or already have decent feel for these tools, links to Completed tutorials are available with commented models.
 
 ### Vivado ###
 
